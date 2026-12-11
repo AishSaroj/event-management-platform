@@ -182,6 +182,6 @@ Never commit actual credentials, database passwords or secret keys.
 
 ## 8. Deployment
 
-Live frontend URL: To be added.
+Live frontend URL: https://event-management-platform-theta-six.vercel.app
 
-Live backend URL: To be added.
+Live backend URL: https://event-management-platform-backend-yq0z.onrender.com
